@@ -5,7 +5,9 @@ Here is an example of the config file:
   "ExternalURL": "auto:10050",
   "MysqlConnectionString": "server=127.0.0.1;uid=root;pwd=password;database=PLGarage",
   "Whitelist": false,
-  "BlockMNR": false,
+  "BlockMNRPS3": false,
+  "BlockMNRPSP": false,
+  "BlockMNRRT": false,
   "BlockLBPK": false,
   "InstanceName": "PLGarage",
   "ServerCommunicationKey": ""
@@ -28,8 +30,14 @@ A boolean value that defines if the users should be whitelisted before connectin
 If set to `true` the program will create a file called `whitelist.json` on the next connection attempt.
 To whitelist a user simply add their name to the list.
 
-### BlockMNR
-Set to `true` if you want to prevent ModNation Racers players from joining your server.
+### BlockMNRPS3
+Set to `true` if you want to prevent ModNation Racers (PS3) players from joining your server.
+
+### BlockMNRPSP
+Set to `true` if you want to prevent ModNation Racers (PSP) players from joining your server.
+
+### BlockMNRRT
+Set to `true` if you want to prevent ModNation Racers: Road Trip players from joining your server.
 
 ### BlockLBPK
 Set to `true` if you want to prevent LittleBigPlanet Karting players from joining your server.
